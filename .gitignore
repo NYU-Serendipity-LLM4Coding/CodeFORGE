@@ -1,0 +1,32 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local execution/build scratch space
+.tmp*/
+.tmp_*/
+.workdir/
+.workdir_parallel/
+*.o
+*.ali
+prog
+
+# Private or bulky run artifacts. The final benchmark and camera-ready
+# aggregate outputs are committed; raw attempts/completions stay local.
+data/
+meta/archive/
+meta/runs/
+meta/analysis/
+meta/dataset_stats_stacked.*
+meta/difficulty/buckets_k5_unified.csv
+report/
+
+# Local paper/figure/export clutter
+CodeFORGE.pdf
+*.drawio*.pdf
+benchmark_raw/Python.jsonl
+
+# Superseded scratch outputs and local archaeology should stay out of release commits.
+runner/analyze_attempts*.py
+!runner/analyze_attempts.py

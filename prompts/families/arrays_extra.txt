@@ -1,0 +1,10 @@
+Read n then n integers; print the 1-based index of the first occurrence of the maximum value.
+Read n then n integers; print the 1-based index of the first occurrence of the minimum value.
+Read n then n integers; print the length of the longest contiguous block where all numbers are equal.
+Read n then n integers; print the number of pairs (i,j) with i<j and a[i]>a[j]; assume n≤2000 so O(n^2) is fine.
+Read n then n integers (may be negative); print the maximum subarray sum over all contiguous subarrays.
+Read n k then n integers; print the maximum sum over all contiguous subarrays of length k.
+Read n then n integers; rotate the array right by one position and print the resulting array.
+Read n then n integers; print the number of indices i such that a[i] is strictly greater than all previous elements.
+Read n then n integers; remove later duplicates keeping only the first occurrence of each value and print the resulting array.
+Read n then n integers; print 1 if the array is strictly increasing, else 0.

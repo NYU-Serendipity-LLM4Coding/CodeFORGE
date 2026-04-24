@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CodeFORGE task",
+  "type": "object",
+  "required": [
+    "task_id",
+    "language",
+    "difficulty",
+    "instruction",
+    "mode",
+    "canonical_solution",
+    "tests"
+  ],
+  "properties": {
+    "task_id": { "type": "string" },
+    "language": {
+      "type": "string",
+      "enum": [
+        "Ada",
+        "COBOL",
+        "D",
+        "Fortran",
+        "Julia",
+        "Lisp",
+        "Lua",
+        "OCaml",
+        "Octave",
+        "Prolog",
+        "REXX",
+        "Tcl",
+        "Python"
+      ]
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["easy", "medium", "hard"]
+    },
+    "instruction": { "type": "string" },
+    "prompt": { "type": "string" },
+    "mode": { "type": "string", "const": "io" },
+    "canonical_solution": { "type": "string" },
+    "tests": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["input", "output"],
+        "properties": {
+          "input": { "type": "string" },
+          "output": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "raw_generation": { "type": "array" },
+    "fp": { "type": "string" },
+    "topic": { "type": "string" },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "verification": { "type": "object" },
+    "difficulty_score": { "type": "number" },
+    "solve_rate": { "type": "number" },
+    "solve_count": { "type": "integer" }
+  },
+  "additionalProperties": true
+}

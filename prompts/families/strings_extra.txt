@@ -1,0 +1,10 @@
+Read two strings on separate lines; print 1 if they are anagrams of each other ignoring spaces and case, else 0.
+Read a string; print the length of the longest word (max length of a contiguous non-space segment).
+Read a string; print the number of distinct characters that appear in it.
+Read a string s and then a pattern p on the next line; print 1 if p appears in s as a substring, else 0.
+Read a string; remove all characters that are not digits 0-9 and print the resulting string (possibly empty).
+Read a string; print the character that appears most frequently (if tie, print the smallest in ASCII).
+Read a string; print the number of (possibly overlapping) occurrences of the substring "abc".
+Read a string; replace every maximal contiguous sequence of digits with a single '#' character and print the result.
+Read a string; remove leading and trailing spaces and compress any internal run of spaces to a single space, then print.
+Read a string; convert all lowercase ASCII letters to uppercase and leave other characters unchanged, then print.
