@@ -298,3 +298,7 @@ python runner/plot_dataset_stats.py --fig-format pdf --fig-width column --style 
 ## Schema
 
 Tasks are stored as JSON Lines. The schema in `schemas/task.schema.json` covers the released languages and the metadata fields used by the verified benchmark.
+
+## License
+
+This repository is released under the Apache License 2.0. See `LICENSE`.

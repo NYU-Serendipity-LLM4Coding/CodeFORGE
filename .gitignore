@@ -12,8 +12,7 @@ __pycache__/
 *.ali
 prog
 
-# Private or bulky run artifacts. The final benchmark and camera-ready
-# aggregate outputs are committed; raw attempts/completions stay local.
+# Private or bulky run artifacts.
 data/
 meta/archive/
 meta/runs/
@@ -26,7 +25,3 @@ report/
 CodeFORGE.pdf
 *.drawio*.pdf
 benchmark_raw/Python.jsonl
-
-# Superseded scratch outputs and local archaeology should stay out of release commits.
-runner/analyze_attempts*.py
-!runner/analyze_attempts.py
